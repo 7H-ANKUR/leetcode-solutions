@@ -1,9 +1,9 @@
 {
-  "totalSolved": 29,
-  "easySolved": 23,
+  "totalSolved": 30,
+  "easySolved": 24,
   "mediumSolved": 6,
   "hardSolved": 0,
-  "lastUpdated": "2026-11-16T06:20:46.154Z",
+  "lastUpdated": "2026-11-16T06:47:24.156Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -406,6 +406,20 @@
       "topics": [
         "Array",
         "Prefix Sum"
+      ]
+    },
+    "0136": {
+      "slug": "single-number",
+      "title": "Single Number",
+      "difficulty": "Easy",
+      "language": "java",
+      "runtime": "0 ms",
+      "memory": "5 MB",
+      "path": "0136-single-number/solution.java",
+      "solvedAt": "2026-11-16T06:47:24.155Z",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
       ]
     }
   }
