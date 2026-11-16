@@ -1,9 +1,9 @@
 {
-  "totalSolved": 28,
-  "easySolved": 22,
+  "totalSolved": 29,
+  "easySolved": 23,
   "mediumSolved": 6,
   "hardSolved": 0,
-  "lastUpdated": "2026-10-31T10:20:46.901Z",
+  "lastUpdated": "2026-11-16T06:20:46.154Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -128,6 +128,20 @@
         "Sliding Window",
         "String",
         "Hash Table"
+      ]
+    },
+    "2243": {
+      "slug": "calculate-digit-sum-of-a-string",
+      "title": "Calculate Digit Sum of a String",
+      "difficulty": "Easy",
+      "language": "java",
+      "runtime": "0 ms",
+      "memory": "5 MB",
+      "path": "2243-calculate-digit-sum-of-a-string/solution.java",
+      "solvedAt": "2026-11-16T06:20:46.154Z",
+      "topics": [
+        "String",
+        "Simulation"
       ]
     },
     "3550": {

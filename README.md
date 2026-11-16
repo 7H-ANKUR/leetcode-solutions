@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-Auto-synced from LeetCode. **28 solved** — 22 Easy, 6 Medium, 0 Hard.
+Auto-synced from LeetCode. **29 solved** — 23 Easy, 6 Medium, 0 Hard.
 
-_Last updated: 2026-10-31T10:20:46.902Z_
+_Last updated: 2026-11-16T06:20:46.154Z_
 
 ## Array
 
@@ -61,6 +61,7 @@ _Last updated: 2026-10-31T10:20:46.902Z_
 | 1108 | [Defanging an IP Address](1108-defanging-an-ip-address/README.md) | Easy | java | 0 ms | 42.1 MB |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | java | 12 ms | 46 MB |
 | 1704 | [Determine if String Halves Are Alike](1704-determine-if-string-halves-are-alike/README.md) | Easy | java | — | — |
+| 2243 | [Calculate Digit Sum of a String](2243-calculate-digit-sum-of-a-string/README.md) | Easy | java | 0 ms | 5 MB |
 
 ## Two Pointers
 
