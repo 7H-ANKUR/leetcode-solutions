@@ -2,7 +2,8 @@
 
 **Difficulty:** Easy
 **Language:** java
-**Memory:** 5 MB
+**Runtime:** 1 ms
+**Memory:** 46.2 MB
 **Topics:** Array, Bit Manipulation
 
 [View on LeetCode](https://leetcode.com/problems/single-number/)

@@ -3,7 +3,7 @@
   "easySolved": 24,
   "mediumSolved": 6,
   "hardSolved": 0,
-  "lastUpdated": "2026-11-16T06:48:23.660Z",
+  "lastUpdated": "2026-12-04T06:03:46.289Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -413,10 +413,10 @@
       "title": "Single Number",
       "difficulty": "Easy",
       "language": "java",
-      "runtime": null,
-      "memory": "5 MB",
+      "runtime": "1 ms",
+      "memory": "46.2 MB",
       "path": "0136-single-number/solution.java",
-      "solvedAt": "2026-11-16T06:48:23.660Z",
+      "solvedAt": "2026-12-04T06:03:46.289Z",
       "topics": [
         "Array",
         "Bit Manipulation"
