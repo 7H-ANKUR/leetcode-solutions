@@ -1,9 +1,9 @@
 {
-  "totalSolved": 30,
+  "totalSolved": 31,
   "easySolved": 24,
   "mediumSolved": 6,
-  "hardSolved": 0,
-  "lastUpdated": "2026-12-04T06:03:46.289Z",
+  "hardSolved": 1,
+  "lastUpdated": "2026-12-15T08:19:31.717Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -420,6 +420,21 @@
       "topics": [
         "Array",
         "Bit Manipulation"
+      ]
+    },
+    "0004": {
+      "slug": "median-of-two-sorted-arrays",
+      "title": "Median of Two Sorted Arrays",
+      "difficulty": "Hard",
+      "language": "java",
+      "runtime": "2 ms",
+      "memory": "10 MB",
+      "path": "0004-median-of-two-sorted-arrays/solution.java",
+      "solvedAt": "2026-12-15T08:19:31.717Z",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer"
       ]
     }
   }
