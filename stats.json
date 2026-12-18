@@ -3,7 +3,7 @@
   "easySolved": 24,
   "mediumSolved": 6,
   "hardSolved": 1,
-  "lastUpdated": "2026-12-15T09:51:05.331Z",
+  "lastUpdated": "2026-12-18T08:11:45.310Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -106,10 +106,10 @@
       "title": "Check if the Sentence Is Pangram",
       "difficulty": "Easy",
       "language": "java",
-      "runtime": "0 ms",
-      "memory": "42.7 MB",
+      "runtime": "4 ms",
+      "memory": "42.3 MB",
       "path": "1832-check-if-the-sentence-is-pangram/solution.java",
-      "solvedAt": "2026-10-20T08:55:43.575Z",
+      "solvedAt": "2026-12-18T08:11:45.309Z",
       "topics": [
         "Hash Table",
         "String"

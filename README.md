@@ -2,7 +2,7 @@
 
 Auto-synced from LeetCode. **31 solved** — 24 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2026-12-15T09:51:05.331Z_
+_Last updated: 2026-12-18T08:11:45.310Z_
 
 ## Array
 
@@ -26,7 +26,7 @@ _Last updated: 2026-12-15T09:51:05.331Z_
 | 0205 | [Isomorphic Strings](0205-isomorphic-strings/README.md) | Easy | java | 7 ms | 43.2 MB |
 | 0383 | [Ransom Note](0383-ransom-note/README.md) | Easy | java | 1 ms | 45.6 MB |
 | 0387 | [First Unique Character in a String](0387-first-unique-character-in-a-string/README.md) | Easy | java | 6 ms | 46.8 MB |
-| 1832 | [Check if the Sentence Is Pangram](1832-check-if-the-sentence-is-pangram/README.md) | Easy | java | 0 ms | 42.7 MB |
+| 1832 | [Check if the Sentence Is Pangram](1832-check-if-the-sentence-is-pangram/README.md) | Easy | java | 4 ms | 42.3 MB |
 
 ## Linked List
 
