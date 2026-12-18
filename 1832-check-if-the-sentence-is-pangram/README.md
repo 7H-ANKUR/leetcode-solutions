@@ -2,8 +2,8 @@
 
 **Difficulty:** Easy
 **Language:** java
-**Runtime:** 4 ms (better than 22.95%)
-**Memory:** 42.3 MB (better than 81.31%)
+**Runtime:** 4 ms
+**Memory:** 42.3 MB
 **Topics:** Hash Table, String
 
 [View on LeetCode](https://leetcode.com/problems/check-if-the-sentence-is-pangram/)
