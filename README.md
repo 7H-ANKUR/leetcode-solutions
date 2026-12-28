@@ -2,13 +2,13 @@
 
 Auto-synced from LeetCode. **31 solved** — 24 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2026-12-18T09:16:06.184Z_
+_Last updated: 2026-12-28T07:10:31.011Z_
 
 ## Array
 
 | # | Title | Difficulty | Language | Runtime | Memory |
 |---|-------|------------|----------|---------|--------|
-| 0001 | [Two Sum](0001-two-sum/README.md) | Easy | java | 45 ms | 46.7 MB |
+| 0001 | [Two Sum](0001-two-sum/README.md) | Easy | java | 0 ms | 10 MB |
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard | java | 2 ms | 10 MB |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | java | 1 ms | 43.8 MB |
 | 0136 | [Single Number](0136-single-number/README.md) | Easy | java | 1 ms | 46.2 MB |
