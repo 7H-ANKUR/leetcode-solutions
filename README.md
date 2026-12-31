@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-Auto-synced from LeetCode. **35 solved** — 28 Easy, 6 Medium, 1 Hard.
+Auto-synced from LeetCode. **36 solved** — 29 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2026-12-31T10:47:02.990Z_
+_Last updated: 2026-12-31T10:52:57.410Z_
 
 ## Array
 
@@ -73,6 +73,7 @@ _Last updated: 2026-12-31T10:47:02.990Z_
 | # | Title | Difficulty | Language | Runtime | Memory |
 |---|-------|------------|----------|---------|--------|
 | 0104 | [Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree/README.md) | Easy | java | 0 ms | 10 MB |
+| 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy | java | 0 ms | 10 MB |
 
 ## Two Pointers
 

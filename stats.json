@@ -1,9 +1,9 @@
 {
-  "totalSolved": 35,
-  "easySolved": 28,
+  "totalSolved": 36,
+  "easySolved": 29,
   "mediumSolved": 6,
   "hardSolved": 1,
-  "lastUpdated": "2026-12-31T10:47:02.990Z",
+  "lastUpdated": "2026-12-31T10:52:57.410Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -494,6 +494,22 @@
       "memory": "10 MB",
       "path": "0104-maximum-depth-of-binary-tree/solution.java",
       "solvedAt": "2026-12-31T10:47:02.989Z",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ]
+    },
+    "0111": {
+      "slug": "minimum-depth-of-binary-tree",
+      "title": "Minimum Depth of Binary Tree",
+      "difficulty": "Easy",
+      "language": "java",
+      "runtime": "0 ms",
+      "memory": "10 MB",
+      "path": "0111-minimum-depth-of-binary-tree/solution.java",
+      "solvedAt": "2026-12-31T10:52:57.410Z",
       "topics": [
         "Tree",
         "Depth-First Search",
