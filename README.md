@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-Auto-synced from LeetCode. **31 solved** — 24 Easy, 6 Medium, 1 Hard.
+Auto-synced from LeetCode. **32 solved** — 25 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2026-12-28T07:10:31.011Z_
+_Last updated: 2026-12-31T10:15:36.731Z_
 
 ## Array
 
@@ -52,6 +52,7 @@ _Last updated: 2026-12-28T07:10:31.011Z_
 
 | # | Title | Difficulty | Language | Runtime | Memory |
 |---|-------|------------|----------|---------|--------|
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | java | 0 ms | 10 MB |
 | 0844 | [Backspace String Compare](0844-backspace-string-compare/README.md) | Easy | java | 3 ms | 42.7 MB |
 
 ## String
