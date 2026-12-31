@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-Auto-synced from LeetCode. **34 solved** — 27 Easy, 6 Medium, 1 Hard.
+Auto-synced from LeetCode. **35 solved** — 28 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2026-12-31T10:27:42.388Z_
+_Last updated: 2026-12-31T10:47:02.990Z_
 
 ## Array
 
@@ -67,6 +67,12 @@ _Last updated: 2026-12-31T10:27:42.388Z_
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | java | 12 ms | 46 MB |
 | 1704 | [Determine if String Halves Are Alike](1704-determine-if-string-halves-are-alike/README.md) | Easy | java | — | — |
 | 2243 | [Calculate Digit Sum of a String](2243-calculate-digit-sum-of-a-string/README.md) | Easy | java | 0 ms | 5 MB |
+
+## Tree
+
+| # | Title | Difficulty | Language | Runtime | Memory |
+|---|-------|------------|----------|---------|--------|
+| 0104 | [Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree/README.md) | Easy | java | 0 ms | 10 MB |
 
 ## Two Pointers
 
