@@ -1,9 +1,9 @@
 {
-  "totalSolved": 33,
-  "easySolved": 26,
+  "totalSolved": 34,
+  "easySolved": 27,
   "mediumSolved": 6,
   "hardSolved": 1,
-  "lastUpdated": "2026-12-31T10:20:31.831Z",
+  "lastUpdated": "2026-12-31T10:27:42.388Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -462,6 +462,22 @@
       "memory": "10 MB",
       "path": "0094-binary-tree-inorder-traversal/solution.java",
       "solvedAt": "2026-12-31T10:20:31.831Z",
+      "topics": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ]
+    },
+    "0145": {
+      "slug": "binary-tree-postorder-traversal",
+      "title": "Binary Tree Postorder Traversal",
+      "difficulty": "Easy",
+      "language": "java",
+      "runtime": "0 ms",
+      "memory": "10 MB",
+      "path": "0145-binary-tree-postorder-traversal/solution.java",
+      "solvedAt": "2026-12-31T10:27:42.387Z",
       "topics": [
         "Stack",
         "Tree",
