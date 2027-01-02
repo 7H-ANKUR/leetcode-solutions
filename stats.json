@@ -1,9 +1,9 @@
 {
-  "totalSolved": 36,
-  "easySolved": 29,
+  "totalSolved": 37,
+  "easySolved": 30,
   "mediumSolved": 6,
   "hardSolved": 1,
-  "lastUpdated": "2026-12-31T10:52:57.410Z",
+  "lastUpdated": "2027-01-02T12:03:42.748Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -128,6 +128,20 @@
         "Sliding Window",
         "String",
         "Hash Table"
+      ]
+    },
+    "1929": {
+      "slug": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "difficulty": "Easy",
+      "language": "java",
+      "runtime": "0 ms",
+      "memory": "10 MB",
+      "path": "1929-concatenation-of-array/solution.java",
+      "solvedAt": "2027-01-02T12:03:42.748Z",
+      "topics": [
+        "Array",
+        "Simulation"
       ]
     },
     "2243": {

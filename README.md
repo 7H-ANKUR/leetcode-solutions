@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-Auto-synced from LeetCode. **36 solved** — 29 Easy, 6 Medium, 1 Hard.
+Auto-synced from LeetCode. **37 solved** — 30 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2026-12-31T10:52:57.410Z_
+_Last updated: 2027-01-02T12:03:42.748Z_
 
 ## Array
 
@@ -17,6 +17,7 @@ _Last updated: 2026-12-31T10:52:57.410Z_
 | 0500 | [Keyboard Row](0500-keyboard-row/README.md) | Easy | java | 1 ms | 42.2 MB |
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/README.md) | Easy | java | 0 ms | 44 MB |
 | 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude/README.md) | Easy | java | 0 ms | 42.7 MB |
+| 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Easy | java | 0 ms | 10 MB |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](3550-smallest-index-with-digit-sum-equal-to-index/README.md) | Easy | java | 1 ms | 45.6 MB |
 
 ## Hash Table
