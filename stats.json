@@ -1,9 +1,9 @@
 {
-  "totalSolved": 39,
-  "easySolved": 32,
+  "totalSolved": 40,
+  "easySolved": 33,
   "mediumSolved": 6,
   "hardSolved": 1,
-  "lastUpdated": "2027-01-02T14:44:27.695Z",
+  "lastUpdated": "2027-01-02T15:45:41.917Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -30,6 +30,20 @@
       "solvedAt": "2026-10-21T09:20:08.169Z",
       "topics": [
         "String"
+      ]
+    },
+    "1207": {
+      "slug": "unique-number-of-occurrences",
+      "title": "Unique Number of Occurrences",
+      "difficulty": "Easy",
+      "language": "java",
+      "runtime": "0 ms",
+      "memory": "10 MB",
+      "path": "1207-unique-number-of-occurrences/solution.java",
+      "solvedAt": "2027-01-02T15:45:41.916Z",
+      "topics": [
+        "Array",
+        "Hash Table"
       ]
     },
     "1456": {

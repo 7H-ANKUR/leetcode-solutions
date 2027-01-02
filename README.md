@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-Auto-synced from LeetCode. **39 solved** — 32 Easy, 6 Medium, 1 Hard.
+Auto-synced from LeetCode. **40 solved** — 33 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2027-01-02T14:44:27.695Z_
+_Last updated: 2027-01-02T15:45:41.917Z_
 
 ## Array
 
@@ -16,6 +16,7 @@ _Last updated: 2027-01-02T14:44:27.695Z_
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | java | — | 5 MB |
 | 0303 | [Range Sum Query - Immutable](0303-range-sum-query-immutable/README.md) | Easy | java | 8 ms | 47.5 MB |
 | 0500 | [Keyboard Row](0500-keyboard-row/README.md) | Easy | java | 1 ms | 42.2 MB |
+| 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/README.md) | Easy | java | 0 ms | 10 MB |
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/README.md) | Easy | java | 0 ms | 44 MB |
 | 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude/README.md) | Easy | java | 0 ms | 42.7 MB |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/README.md) | Easy | java | 0 ms | 10 MB |
