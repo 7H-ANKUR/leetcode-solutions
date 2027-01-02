@@ -1,9 +1,9 @@
 {
-  "totalSolved": 40,
+  "totalSolved": 41,
   "easySolved": 33,
-  "mediumSolved": 6,
+  "mediumSolved": 7,
   "hardSolved": 1,
-  "lastUpdated": "2027-01-02T15:45:41.917Z",
+  "lastUpdated": "2027-01-02T16:03:08.657Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -572,6 +572,23 @@
       "topics": [
         "Two Pointers",
         "String"
+      ]
+    },
+    "0075": {
+      "slug": "sort-colors",
+      "title": "Sort Colors",
+      "difficulty": "Medium",
+      "language": "java",
+      "runtime": "0 ms",
+      "memory": "10 MB",
+      "path": "0075-sort-colors/solution.java",
+      "solvedAt": "2027-01-02T16:03:08.657Z",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
       ]
     }
   }
