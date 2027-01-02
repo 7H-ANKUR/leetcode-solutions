@@ -1,9 +1,9 @@
 {
-  "totalSolved": 37,
-  "easySolved": 30,
+  "totalSolved": 38,
+  "easySolved": 31,
   "mediumSolved": 6,
   "hardSolved": 1,
-  "lastUpdated": "2027-01-02T12:03:42.748Z",
+  "lastUpdated": "2027-01-02T14:24:49.824Z",
   "problems": {
     "1004": {
       "slug": "max-consecutive-ones-iii",
@@ -529,6 +529,21 @@
         "Depth-First Search",
         "Breadth-First Search",
         "Binary Tree"
+      ]
+    },
+    "0217": {
+      "slug": "contains-duplicate",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "language": "java",
+      "runtime": "0 ms",
+      "memory": "10 MB",
+      "path": "0217-contains-duplicate/solution.java",
+      "solvedAt": "2027-01-02T14:24:49.824Z",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting"
       ]
     }
   }

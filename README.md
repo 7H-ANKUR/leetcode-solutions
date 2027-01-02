@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-Auto-synced from LeetCode. **37 solved** — 30 Easy, 6 Medium, 1 Hard.
+Auto-synced from LeetCode. **38 solved** — 31 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2027-01-02T12:03:42.748Z_
+_Last updated: 2027-01-02T14:24:49.825Z_
 
 ## Array
 
@@ -12,6 +12,7 @@ _Last updated: 2027-01-02T12:03:42.748Z_
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard | java | 2 ms | 10 MB |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | java | 1 ms | 43.8 MB |
 | 0136 | [Single Number](0136-single-number/README.md) | Easy | java | 1 ms | 46.2 MB |
+| 0217 | [Contains Duplicate](0217-contains-duplicate/README.md) | Easy | java | 0 ms | 10 MB |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | java | — | 5 MB |
 | 0303 | [Range Sum Query - Immutable](0303-range-sum-query-immutable/README.md) | Easy | java | 8 ms | 47.5 MB |
 | 0500 | [Keyboard Row](0500-keyboard-row/README.md) | Easy | java | 1 ms | 42.2 MB |
