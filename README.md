@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-Auto-synced from LeetCode. **38 solved** — 31 Easy, 6 Medium, 1 Hard.
+Auto-synced from LeetCode. **39 solved** — 32 Easy, 6 Medium, 1 Hard.
 
-_Last updated: 2027-01-02T14:24:49.825Z_
+_Last updated: 2027-01-02T14:44:27.695Z_
 
 ## Array
 
@@ -83,6 +83,7 @@ _Last updated: 2027-01-02T14:24:49.825Z_
 |---|-------|------------|----------|---------|--------|
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy | java | 14 ms | 45.9 MB |
 | 0151 | [Reverse Words in a String](0151-reverse-words-in-a-string/README.md) | Medium | java | 7 ms | 44 MB |
+| 0344 | [Reverse String](0344-reverse-string/README.md) | Easy | java | 0 ms | 10 MB |
 | 0345 | [Reverse Vowels of a String](0345-reverse-vowels-of-a-string/README.md) | Easy | java | 3 ms | 46.2 MB |
 | 0392 | [Is Subsequence](0392-is-subsequence/README.md) | Easy | java | 2 ms | 43 MB |
 | 1768 | [Merge Strings Alternately](1768-merge-strings-alternately/README.md) | Easy | java | 4 ms | 43.3 MB |
